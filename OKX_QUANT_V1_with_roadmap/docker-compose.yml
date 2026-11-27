@@ -1,0 +1,14 @@
+services:
+  okx-quant:
+    build: .
+    container_name: okx-quant-v1
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - quant-data:/app/data
+
+volumes:
+  quant-data:

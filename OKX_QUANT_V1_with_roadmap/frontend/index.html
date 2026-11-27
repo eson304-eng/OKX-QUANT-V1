@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>OKX QUANT</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/static/icon-192.png">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div><h1>OKX QUANT</h1><p>V1 · K 線策略掃描器</p></div>
+  <span id="status" class="pill">連線中</span>
+</header>
+<main>
+  <section class="summary">
+    <article><small>監控合約</small><strong>BTC · ETH · SOL</strong></article>
+    <article><small>單筆風險設定</small><strong id="risk">0.5%</strong></article>
+    <article><small>模擬權益</small><strong id="equity">800 USDT</strong></article>
+  </section>
+  <section class="panel">
+    <div class="section-title"><h2>系統狀態</h2><button id="refresh">更新</button></div>
+    <p id="lastscan">等待首次掃描…</p>
+    <p class="muted">自動掃描由伺服器執行；關閉 iPhone App 不會停止伺服器掃描。</p>
+    <div id="errors"></div>
+  </section>
+  <section>
+    <div class="section-title"><h2>TREND SIGNAL HUB</h2><span class="muted">最新 100 筆</span></div>
+    <div id="signals" class="signals"><div class="empty">目前尚無符合條件的訊號</div></div>
+  </section>
+  <section class="panel note">
+    <h3>交易規則</h3>
+    <p>1H 趨勢 → 15M 回踩確認 → 5M 收盤確認</p>
+    <p>TP1：1R（50%） · TP2：2.5R（50%）</p>
+    <p>風險預算參考 0.5%；尚未計算 OKX 合約張數，V1 不會自動下單。</p>
+  </section>
+</main>
+<nav><span class="active">總覽</span><span>掃描</span><span>回測（開發中）</span><span>設定</span></nav>
+<script src="/static/app.js"></script>
+</body>
+</html>
